@@ -1,8 +1,8 @@
 {
   "code": "005930",
   "date": "2026-12-16",
-  "close": 171600,
-  "marketStatus": "OPEN",
-  "fetchedAt": "2026-12-16T11:39:25+09:00",
+  "close": 174800,
+  "marketStatus": "CLOSE",
+  "fetchedAt": "2026-12-17T02:35:55+09:00",
   "source": "네이버 증권"
 }
